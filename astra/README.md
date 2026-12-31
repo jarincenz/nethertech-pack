@@ -23,7 +23,7 @@ Vlastné pluginy pre Paper 1.21.4 a novší, Java 21 a novšia. Každý ide aj s
 | **AstraSkyblock** | ostrovy, úlohy, generátor rúd, vylepšenia, rebríček | `/is` |
 | **AstraOneBlock** | jeden nekonečný blok, 9 fáz, truhly, zvieratá | `/ob` |
 
-`astra.jar` je štartér servera, nastavený na Paper 26.2 (Java 25). Vytvorí si súbory, stiahne jadro a nahrá tieto pluginy. Skyblock, OneBlock, Factions a RPG má na začiatku vypnuté, zapínajú sa v `astra.properties`.
+`astra.jar` je štartér servera, nastavený na Paper 26.2 (Java 25) a 8 GB RAM (`pamat` v `astra.properties`). Vytvorí si súbory, stiahne jadro a nahrá tieto pluginy. Skyblock, OneBlock, Factions a RPG má na začiatku vypnuté, zapínajú sa v `astra.properties`.
 
 ## Inštalácia
 1. Daj jary do `plugins` a reštartuj server.
