@@ -7,7 +7,7 @@ Vlastné pluginy pre Paper 1.21.4 a novší, Java 21 a novšia. Každý ide aj s
 | **AstraEssentials** | home, warpy, spawn, tpa, kity, chat, správy, pošta, viac mien s jednou hlavnou | `/menu` `/home` `/tpa` `/kit` `/pay` `/exchange` |
 | **AstraVault** | spája peniaze a práva s inými pluginmi, náhrada za Vault | `/astravault` |
 | **AstraPerms** | skupiny, prefixy, práva aj na čas, v hre aj na webe | `/ap` |
-| **AstraMenu** | vlastné menu a príkazy, funkcie sa vyberajú zo zoznamu, v hre aj na webe | `/am` `/shop` |
+| **AstraMenu** 1.1.0 | vlastné menu a príkazy, dropy z mobov (itemy, peniaze v ktorejkoľvek mene, príkazy, šance), v hre aj na webe | `/am` `/am drops` `/shop` |
 | **AstraBans** | ban, mute, kick, varovania, história, nahlásenia, v hre aj na webe | `/punish` `/ban` `/history` `/report` |
 | **AstraDisplay** | hologramy, tab, scoreboard, mená nad hlavou, MOTD, údržba, oznamy | `/holo` `/sb` `/maintenance` |
 | **AstraWeb** | webová stránka pre Perms, Menu a Bans, posiela resource pack z Items | `/astraweb` |
