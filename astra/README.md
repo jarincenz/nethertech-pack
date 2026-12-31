@@ -25,6 +25,8 @@ Vlastné pluginy pre Paper 1.21.4 a novší, Java 21 a novšia. Každý ide aj s
 
 `astra.jar` je štartér servera, nastavený na Paper 26.2 (Java 25) a 8 GB RAM (`pamat` v `astra.properties`). Vytvorí si súbory, stiahne jadro a nahrá tieto pluginy. Skyblock, OneBlock, Factions a RPG má na začiatku vypnuté, zapínajú sa v `astra.properties`.
 
+Na PC daj `astra.jar` a `start.bat` do prázdneho priečinka a spusti `start.bat`. Otvorí sa vlastné okno s konzolou, hráčmi, TPS a tlačidlami. Klasickú konzolu otvorí `konzola.bat`. Na hostingu stačí `astra.jar`, okno sa tam neotvára.
+
 ## Inštalácia
 1. Daj jary do `plugins` a reštartuj server.
 2. Nenechávaj naraz dva pluginy na to isté: AstraVault namiesto Vault, AstraPerms namiesto LuckPerms, AstraEssentials namiesto CMI alebo EssentialsX, AstraBans namiesto LiteBans, AstraEdit namiesto WorldEdit, AstraGuard namiesto WorldGuard.
